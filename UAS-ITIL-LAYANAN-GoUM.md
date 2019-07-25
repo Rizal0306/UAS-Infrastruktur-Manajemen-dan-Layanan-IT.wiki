@@ -1,8 +1,10 @@
-# Nama : Rizal Ajie Wiyono
-# NIM   : 20160803092
-# Matkul : Infrastruktur  Manajemen Layanan IT
+Nama     : Rizal Ajie Wiyono
+NIM      : 20160803092
+Matkul   : Infrastruktur  Manajemen Layanan IT
 
 ---
+
+# IMPLEMENTASI LAYANAN ITIL PADA GO ONLINE USAHA MIKRO
 
 ****1. Where am I ?****
 
