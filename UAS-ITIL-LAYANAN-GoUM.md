@@ -1,6 +1,6 @@
 # Nama : Rizal Ajie Wiyono
-NIM   : 20160803092
-Matkul : Infrastruktur Manajemen Layanan IT
+# NIM   : 20160803092
+# Matkul : Infrastruktur  Manajemen Layanan IT
 
 ---
 
