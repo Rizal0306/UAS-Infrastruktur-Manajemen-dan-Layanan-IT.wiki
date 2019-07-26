@@ -30,9 +30,10 @@ Apabila sudah terdapat email konfirmasi dari GoUM selanjutnya anda tinggal menun
 
 1.  Buka Website GOUM Berbasis Android
 2. Pilih produk yang Anda inginkan dan kalian diarahkan ke "Chat Langsung" dan "Detail"
-3.  Pada langkah Login Email, masukkan email Anda 
-4.  Masukkan informasi pengiriman Anda dan pilih metode pembayaran
-5.  Konfirmasi pesanan Anda
+3. Bisa untuk menambahkan pada Keranjang sehingga nantinya langsung klik proses pada menu keranjang tersebut
+4. Setelah Anda diarahkan ke data diri untuk mengisi Nama, No. Hp dan Alamat Anda
+5. Masukkan informasi pengiriman Anda dan setelah itu selesai. Nanti Anda di chat langsung oleh penjual untuk memastikan barang produk yang Anda beli di Go Online Usaha Mikro
+6.  Konfirmasi pesanan Anda
 Kami mempersilahkan Anda untuk membuat akun untuk mendapatkan informasi terbaru dan menarik dari GOUM, ditambah memiliki informasi dan riwayat order Anda tersimpan untuk pengalaman berbelanja.
 
 **5. What’s happening at GOUM? suggestions for going forward?**
