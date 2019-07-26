@@ -10,7 +10,11 @@
 
 ****1. Where am I ?****
 
-
+![Screenshot_2019-07-25-08-40-23-93](uploads/f99eebbdaceb667fd05f549a53283584/Screenshot_2019-07-25-08-40-23-93.png)
+![Screenshot_2019-07-25-08-40-35-02](uploads/8b1042f9f1acb93e224bec1f82d7579a/Screenshot_2019-07-25-08-40-35-02.png)
+![Screenshot_2019-07-25-08-40-50-60](uploads/0f009a8d791cc41bf7340d7c157d21f2/Screenshot_2019-07-25-08-40-50-60.png)
+![Screenshot_2019-07-26-22-07-44-74](uploads/14e2595c1c04d4c84b91488d91f5305d/Screenshot_2019-07-26-22-07-44-74.png)
+![Screenshot_2019-07-26-22-07-51-06](uploads/72a32d574cbb86002ff563389351c9e7/Screenshot_2019-07-26-22-07-51-06.png)
 
 Pencanangan gerakan 100.000 Usaha Mikro, Kecil, dan Menengah (UMKM) Go Online secara serentak di 30 kota/kabupaten di Indonesia digagas seiring dengan visi Presiden Joko Widodo untuk menjadikan Indonesia sebagai Digital Energy of Asia.
 Gerakan yang diadakan di Creative Space Galeri Indonesia Wow, Gedung SMESCO UKM Jakarta ini bertujuan untuk memfasilitasi dan memberikan kesempatan pada UMKM di berbagai daerah untuk siap bersaing di pasar yang lebih luas. Pemerintah, dalam hal ini Kementerian Koperasi dan UKM bersama Kementerian Kominfo, berkomitmen untuk mengonlinekan 8 Juta UMKM sampai tahun 2020. Komitmen ini menunjukan keberpihakan pemerintah dalam memajukan UMKM sebagai salah satu tulang punggung perekonomian Indonesia. 
