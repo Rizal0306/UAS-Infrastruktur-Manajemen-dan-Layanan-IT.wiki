@@ -82,6 +82,18 @@ Untuk meningkatkan layanan interaksi mungkin harus adanya fitur baru dari GOUM i
 **Fitur**
 Untuk fitur dari layanan GOUM ini sudah bagus, walaupun masih proses untuk berkembang. Mungkin saran dari saya diharapkan Galeri Produk Usaha Mikro Kabupaten Tangerang mampu menyediakan atau menambahkan barang yang lebih banyak lagi yang berbelanja di GOUM.
 
+**Hasil Pengujian Aplikasi Go Online Usaha Mikro**
+
+| Fungsi yang diuji | Kondisi | Output yang diharapkan | Output yang dihasilkan sistem | Status pengujian |
+| ------ | ------ | ------ | ------ | ------ |
+| Pencarian Produk GOUM | Form diisi dengan benar | Sukses cari data | Sukses cari data | Valid |
+| Ubah profil GOUM | Form diisi dengan benar | Sukses ubah data | Sukses ubah data | Valid |
+| Tambah produk GOUM | Form diisi dengan benar | Sukses tambah data | Sukses tambah data | Valid |
+| Ubah produk GOUM | Form diisi dengan benar | Gagal tambah data | Gagal tambah data | Valid |
+| Pencarian arah ke lokasi GOUM | Klik pada button yang disediakan | Sukses cari arah | Sukses cari arah | Valid |
+| Kirim pesan ke GOUM | Nomor telepon pesan telah terisi | Sukses kirim pesan dan tampilkan notifikasi | Sukses kirim pesan dan tampilan notifikasi | Valid | 
+| | Nomor telepon tidak terisi dan pesan terisi | Gagal pesan terkirim pesan dan notifikasi | Gagal kirim pesan dan notifikasi | Valid |
+
 **KESIMPULAN**
 
 Berdasarkan pada implementasi yang dilakukan, dapat 
