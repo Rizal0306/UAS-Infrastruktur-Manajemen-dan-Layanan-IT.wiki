@@ -82,3 +82,20 @@ Untuk meningkatkan layanan interaksi mungkin harus adanya fitur baru dari GOUM i
 **Fitur**
 Untuk fitur dari layanan GOUM ini sudah bagus, walaupun masih proses untuk berkembang. Mungkin saran dari saya diharapkan Galeri Produk Usaha Mikro Kabupaten Tangerang mampu menyediakan atau menambahkan barang yang lebih banyak lagi yang berbelanja di GOUM.
 
+**KESIMPULAN**
+Berdasarkan pada implementasi yang dilakukan, dapat 
+diambil kesimpulan bahwa dengan adanya aplikasi tersebut 
+para pelaku GOUM yang sudah memiliki tempat usaha 
+dapat melakukan pendaftaran produk untuk promosi ke 
+dalam aplikasi tersebut, serta dapat melakukan transaksi 
+ataupun negosiasi jarak jauh sehingga masyarakat sebagai 
+pembeli dapat melakukan transaksi dimanapun dan 
+kapanpun. Aplikasi juga dapat digunakan sebagai alat 
+promosi sehingga diharapkan dapat meningkatkan 
+pendapatan dari para pelaku usaha. 
+Aplikasi penjualan GOUM dibangun dengan teknologi 
+mobile pada platform android. Sedangkan untuk pengembangan ke depan, diharapkan 
+agar aplikasi ini dapat berjalan pada sistem operasi
+yang multi platform. Hal ini dikarenakan tidak semua 
+pengguna menggunakan sistem operasi android pada 
+smartphone mereka.
