@@ -83,6 +83,7 @@ Untuk meningkatkan layanan interaksi mungkin harus adanya fitur baru dari GOUM i
 Untuk fitur dari layanan GOUM ini sudah bagus, walaupun masih proses untuk berkembang. Mungkin saran dari saya diharapkan Galeri Produk Usaha Mikro Kabupaten Tangerang mampu menyediakan atau menambahkan barang yang lebih banyak lagi yang berbelanja di GOUM.
 
 **KESIMPULAN**
+
 Berdasarkan pada implementasi yang dilakukan, dapat 
 diambil kesimpulan bahwa dengan adanya aplikasi tersebut 
 para pelaku GOUM yang sudah memiliki tempat usaha 
